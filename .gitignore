@@ -2,11 +2,12 @@
 
 # Local editor / agent workspace state
 .obsidian/
-.claude/
+# Allow .claude/settings.json to be committed (shared team config)
+.claude/*
+!.claude/settings.json
 .omc/
 .omx/
 .codex/
-.claude/
 .claude-code/
 .opencode/
 .openclaw/
